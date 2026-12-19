@@ -216,7 +216,7 @@
 - [openfilm/openfilm](https://github.com/openfilm/openfilm) - The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.
 - [faris-sait/openshorts](https://github.com/faris-sait/openshorts) - AI-powered vertical video generator that turns long YouTube videos or uploads into viral short clips (9:16).
 - [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) - A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Le
-- [MrGo2/icloud-mcp](https://github.com/MrGo2/icloud-mcp) - Apple MCP server for Claude, Codex, Cursor and VS Code. Use Mail, Calendar, Contacts, Reminders, Notes, Messages and Safari on macOS, or access iCloud Mail, Calendar and Contacts across platforms. Opt
+- [MrGo2/icloud-mcp](https://github.com/MrGo2/icloud-mcp) - Apple MCP server for Claude, Codex, Cursor and VS Code. Use Mail, Calendar, Contacts, Reminders, Notes, Messages, Safari and optional iCloud Drive on macOS, or iCloud Mail, Calendar and Contacts acros
 - [Vaspyyy/PowerDeleteSuite-updated](https://github.com/Vaspyyy/PowerDeleteSuite-updated) - Power Delete Suite for Reddit
 - [Wodiom/Viaduct-CLI](https://github.com/Wodiom/Viaduct-CLI) - A command-line tool that converts a Google Chrome extension into a Safari Web Extension
 - [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) - Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。
@@ -329,7 +329,7 @@
 ## Nix 
 
 - [ryan4yin/nix-config](https://github.com/ryan4yin/nix-config) - ❄️ My nix config for both desktops(NixOS+macOS) and homelab servers(NixOS).
-- [dustinlyons/nixos-config](https://github.com/dustinlyons/nixos-config) - General purpose Nix starter template for macOS or NixOS w/ step-by-step instructions
+- [dustinlyons/nixos-config](https://github.com/dustinlyons/nixos-config) - Agent-ready NixOS & macOS (nix-darwin) starter template: Nix Flakes, Home Manager, Homebrew, Wayland desktops, disko, and agenix with built-in AGENTS.md & skills
 - [Tarow/nix-config](https://github.com/Tarow/nix-config) - 
 - [nix-darwin/nix-darwin](https://github.com/nix-darwin/nix-darwin) - Manage your macOS using Nix
 
